@@ -4,5 +4,10 @@ backup_*/
 *.docx
 capture/
 stitch/
+plan/
+*.bat
+*.vbs
+*.ps1
 .DS_Store
 Thumbs.db
+
