@@ -1,0 +1,7 @@
+이 페이지가 함께 배포하는 오픈소스
+
+- Tailwind CSS (MIT) - Copyright (c) Tailwind Labs, Inc.  https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE
+- jsQR 1.4.0 (Apache-2.0)  https://github.com/cozmo/jsQR/blob/master/LICENSE
+- Material Symbols (Apache-2.0)  https://github.com/google/material-design-icons/blob/master/LICENSE
+- Nunito Sans (SIL Open Font License 1.1)  https://github.com/googlefonts/NunitoSans/blob/main/OFL.txt
+- Plus Jakarta Sans (SIL Open Font License 1.1)  https://github.com/tokotype/PlusJakartaSans/blob/master/OFL.txt

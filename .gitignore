@@ -1,0 +1,8 @@
+# 백업 및 임시 폴더 제외
+backup_*/
+*.backup.*
+*.docx
+capture/
+stitch/
+.DS_Store
+Thumbs.db

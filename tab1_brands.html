@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/><title>캐릭터 랜드 · 브랜드</title><link rel="icon" type="image/png" href="assets/icons/favicon-48.png"/><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"/><meta name="apple-mobile-web-app-title" content="캐릭터 랜드"/><meta content="mobile_tab" name="shell-type"/><link href="assets/vendor/fonts.css" rel="stylesheet"/>
+<script src="assets/vendor/tailwind.js"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-dim": "#dbdad6", "tertiary-fixed-dim": "#e3c459", "on-error-container": "#93000a", "background": "#fbf9f5", "surface-tint": "#a83255", "on-tertiary-fixed": "#231b00", "inverse-surface": "#30312e", "inverse-primary": "#ffb1c0", "on-surface-variant": "#564145", "surface-container-highest": "#e4e2de", "primary-container": "#ff7597", "error-container": "#ffdad6", "surface-container-low": "#f5f3ef", "on-tertiary-container": "#453700", "on-secondary-fixed-variant": "#004c6c", "surface-container-lowest": "#ffffff", "surface-bright": "#fbf9f5", "secondary-fixed-dim": "#84cfff", "surface-variant": "#e4e2de", "secondary-container": "#76cafe", "surface-container": "#efeeea", "outline": "#8a7175", "tertiary": "#715c00", "surface-container-high": "#eae8e4", "on-secondary": "#ffffff", "on-secondary-fixed": "#001e2e", "surface": "#fbf9f5", "secondary-fixed": "#c7e7ff", "on-primary": "#ffffff", "on-surface": "#1b1c1a", "on-primary-container": "#740430", "on-tertiary": "#ffffff", "primary-fixed": "#ffd9df", "error": "#ba1a1a", "inverse-on-surface": "#f2f0ed", "primary": "#a83255", "on-error": "#ffffff", "on-background": "#1b1c1a", "primary-fixed-dim": "#ffb1c0", "secondary": "#00658e", "tertiary-fixed": "#ffe179", "on-secondary-container": "#005478", "on-tertiary-fixed-variant": "#554500", "outline-variant": "#ddbfc3", "tertiary-container": "#bca038", "on-primary-fixed-variant": "#88183e", "on-primary-fixed": "#3f0016" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "1.75rem", "space-2xl": "2.5rem", "space-md": "0.875rem", "space-sm": "0.5rem", "margin": "1.5rem", "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "space-lg": "1.25rem", "gutter": "1rem", "margin-mobile": "1rem" }, fontFamily: { "label-md": ["Nunito Sans"], "body-lg": ["Nunito Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Nunito Sans"], "label-lg": ["Nunito Sans"], "body-sm": ["Nunito Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Nunito Sans"] }, fontSize: { "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "fontWeight": "800" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "17px", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "800" }], "headline-lg": ["26px", { "lineHeight": "34px", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }] } } } }</script><script src="theme.js"></script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<link href="responsive.css" rel="stylesheet"/></head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen antialiased selection:bg-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed"><span class="material-symbols-outlined text-[18px] text-primary animate-pulse">auto_awesome</span><span class="font-headline-sm text-headline-sm tracking-tight text-primary">캐릭터 랜드</span></div></div><div class="flex items-center gap-space-xs"><a class="h-11 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md flex items-center gap-1 shadow-[0_4px_16px_rgb(var(--c-primary-container)/0.25)] active:scale-95 transition-transform duration-150" data-path="register-treasure" href="tab2_treasure.html#register"><span class="material-symbols-outlined text-[18px]">add_circle</span><span>보물 등록</span></a><button aria-label="하트 알림" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary active:scale-95 transition-all" type="button"><span class="material-symbols-outlined text-[22px]">favorite</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin-mobile pb-space-2xl gap-space-lg">
+<!-- Topic Intro Header -->
+<section class="flex flex-col gap-space-xs mt-space-sm">
+<div class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-primary">domain_verification</span>
+<span>글로벌 IP &amp; 제작사 탐구</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+      전 세계를 사로잡은<br/><span class="text-primary">캐릭터 명가</span> 컬렉션 🏢
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+      단순한 그림을 넘어 거대한 팬덤 문화와 트렌드를 만든 글로벌 브랜드의 성공 비결과 대표 보물들을 만나보세요.
+    </p>
+<!-- Quick Brand Pills Filter (Interactive) -->
+<div class="flex items-center gap-space-xs overflow-x-auto py-1.5 no-scrollbar">
+<button class="brand-filter-btn px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm active:scale-95 transition-all whitespace-nowrap" data-filter="all" type="button">전체보기</button>
+<button class="brand-filter-btn px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md active:scale-95 transition-all whitespace-nowrap" data-filter="sanrio" type="button">🎀 산리오</button>
+<button class="brand-filter-btn px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md active:scale-95 transition-all whitespace-nowrap" data-filter="spiral" type="button">🌀 스파이럴 큐트</button>
+<button class="brand-filter-btn px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md active:scale-95 transition-all whitespace-nowrap" data-filter="popmart" type="button">📦 팝마트</button>
+<button class="brand-filter-btn px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md active:scale-95 transition-all whitespace-nowrap" data-filter="k-character" type="button">🇰🇷 K-스튜디오</button>
+</div>
+</section>
+<!-- Brand Card 1: Sanrio -->
+<article class="brand-card flex flex-col bg-surface-container-lowest rounded-lg p-space-lg shadow-[0_8px_24px_-4px_rgb(var(--c-shadow)/0.25)] gap-space-md" data-category="sanrio">
+<!-- Card Header -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary shadow-inner">
+<span class="material-symbols-outlined text-[26px]">celebration</span>
+</div>
+<div>
+<span class="inline-block px-2 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm mb-0.5">일본 · 1960~</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">산리오 (Sanrio)</h3>
+</div>
+</div>
+<button aria-label="산리오 찜하기" class="brand-heart-btn w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<!-- Brand Quote & Secret Summary -->
+<div class="p-space-md rounded bg-primary-fixed/30 text-on-primary-fixed flex flex-col gap-1">
+<p class="font-label-md text-label-md text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">how_to_vote</span> 팬덤 참여형 브랜딩의 절대 강자
+      </p>
+<p class="font-body-md text-body-md">
+        1974년생 헬로키티부터 큰 사랑을 받는 시나모롤, 반항적인 귀여움 쿠로미까지! 매년 열리는 팬 투표 '산리오 캐릭터 대상'으로 살아있는 생태계를 유지합니다.
+      </p>
+</div>
+<!-- Tags -->
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#시나모롤</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#쿠로미</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#포차코</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#마이멜로디</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#한교동</span>
+</div>
+<!-- Goods Gallery Carousel -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">local_mall</span> 대표 굿즈 갤러리
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">소장품 3종</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up of a pastel Cinnamoroll plush doll keychain with fluffy white ears and cute blue eyes resting on a soft pink satin fabric surface, warm cozy lighting, pastel color grading." src="assets/stitch/brand_01.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">구름 마스코트 키링</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Kuromi gothic-lolita mini shoulder pouch with purple ribbon accents and skull embroidery, displayed on a clean pastel marble vanity counter, bright playful studio lighting." src="assets/stitch/brand_02.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">쿠로미 레이스 파우치</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Pochacco nostalgic vinyl retro collector coin bank with light blue sports hat, clean pastel aesthetic, soft diffused morning daylight." src="assets/stitch/brand_03.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">포차코 레트로 저금통</span>
+</div>
+</div>
+</div>
+<!-- Card Action -->
+<a class="mt-space-xs h-11 px-4 rounded-full bg-surface-container text-primary font-label-md text-label-md flex items-center justify-between hover:bg-primary-fixed/40 transition-colors" target="_blank" rel="noopener noreferrer" href="http://sanriokorea.co.kr/">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">storefront</span>산리오 코리아 공식 스토어</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</article>
+<!-- Brand Card 2: Spiral Cute & Nagano -->
+<article class="brand-card flex flex-col bg-surface-container-lowest rounded-lg p-space-lg shadow-[0_8px_24px_-4px_rgb(var(--c-shadow)/0.25)] gap-space-md" data-category="spiral">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary shadow-inner">
+<span class="material-symbols-outlined text-[26px]">cyclone</span>
+</div>
+<div>
+<span class="inline-block px-2 py-0.5 rounded-full bg-secondary-fixed-dim/40 text-on-secondary-fixed font-label-sm text-label-sm mb-0.5">나가노 작가 · 스파이럴 큐트</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">스파이럴 큐트 (Chiikawa)</h3>
+</div>
+</div>
+<button aria-label="스파이럴 큐트 찜하기" class="brand-heart-btn w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="p-space-md rounded bg-secondary-fixed/40 text-on-secondary-fixed flex flex-col gap-1">
+<p class="font-label-md text-label-md text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">bubble_chart</span> SNS 낙서 한 줄에서 글로벌 신드롬으로
+      </p>
+<p class="font-body-md text-body-md">
+        '이런 식으로 살고 싶다'는 단순한 트윗 한 줄에서 출발해 일본 후지TV 애니메이션 방영, 팝업스토어 오픈런을 이끌어낸 현대적 IP 모델. 현실 풍자와 따뜻한 우정의 절묘한 밸런스가 핵심입니다.
+      </p>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#치이카와</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#하치와레</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#우사기</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#모몬가</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#쿠리만쥬</span>
+</div>
+<!-- Goods Gallery -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_mall</span> 대표 굿즈 갤러리
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">소장품 3종</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Chubby Chiikawa crying face plush with tiny weeding license certificate badge, soft creamy pastel background, delicate studio tabletop shot." src="assets/stitch/brand_04.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">제초 5급 합격 마스코트</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Hachiware cat character blue and white ceramic ramen bowl and matching spoon on a warm wooden cafe tray with soft pastel decor." src="assets/stitch/brand_05.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">하치와레 라멘기 세트</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Energetic Usagi yellow bunny screaming expression vinyl nightlight illuminating warm glow on a bedside table, cozy night atmosphere." src="assets/stitch/brand_06.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">우사기 우라 무드등</span>
+</div>
+</div>
+</div>
+<a class="mt-space-xs h-11 px-4 rounded-full bg-surface-container text-secondary font-label-md text-label-md flex items-center justify-between hover:bg-secondary-fixed/50 transition-colors" target="_blank" rel="noopener noreferrer" href="https://nagano-market.jp/">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">shopping_bag</span>치이카와 마켓(Nagano Market)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</article>
+<!-- Brand Card 3: POP MART -->
+<article class="brand-card flex flex-col bg-surface-container-lowest rounded-lg p-space-lg shadow-[0_8px_24px_-4px_rgb(var(--c-shadow)/0.25)] gap-space-md" data-category="popmart">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[26px]">inventory_2</span>
+</div>
+<div>
+<span class="inline-block px-2 py-0.5 rounded-full bg-tertiary-fixed-dim/50 text-on-tertiary-container font-label-sm text-label-sm mb-0.5">글로벌 아트토이 No.1</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">팝마트 (POP MART)</h3>
+</div>
+</div>
+<button aria-label="팝마트 찜하기" class="brand-heart-btn w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="p-space-md rounded bg-tertiary-fixed/30 text-on-tertiary-container flex flex-col gap-1">
+<p class="font-label-md text-label-md text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">mystery</span> 어른이들의 도파민 '블라인드 박스' 신화
+      </p>
+<p class="font-body-md text-body-md">
+        장난감을 넘어 현대 예술로 승격시킨 팝마트! 시리즈마다 확률이 다른 '시크릿(Secret)' 한정판 전략과 전 세계 아티스트 인큐베이팅으로 키덜트 시장의 독보적 아이콘이 되었습니다.
+      </p>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#라부부(LABUBU)</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#디무(DIMOO)</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#몰리(MOLLY)</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#스컬판다</span>
+</div>
+<!-- Goods Gallery -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">local_mall</span> 대표 굿즈 갤러리
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">소장품 3종</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="THE MONSTERS Labubu monster vinyl doll keychain with whimsical sharp teeth smile and furry brown texture, aesthetic shelf arrangement." src="assets/stitch/brand_07.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">라부부 마카롱 키링</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="SKULLPANDA City of Night artistic designer toy miniature figure displayed inside an illuminated transparent acrylic display cube case." src="assets/stitch/brand_08.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">스컬판다 쇼케이스 피규어</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Colorful sealed POP MART blind box packaging with holographic foil seal and playful character graphics, bright cheerful studio backdrop." src="assets/stitch/brand_09.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">디무 블라인드 미개봉 박스</span>
+</div>
+</div>
+</div>
+<a class="mt-space-xs h-11 px-4 rounded-full bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-between hover:bg-tertiary-fixed/40 transition-colors" target="_blank" rel="noopener noreferrer" href="https://www.popmart.com/kr">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">token</span>팝마트 코리아 공식 온라인 플래그십</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</article>
+<!-- Brand Card 4: K-Character Studios -->
+<article class="brand-card flex flex-col bg-surface-container-lowest rounded-lg p-space-lg shadow-[0_8px_24px_-4px_rgb(var(--c-shadow)/0.25)] gap-space-md" data-category="k-character">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-inner">
+<span class="material-symbols-outlined text-[26px]">auto_stories</span>
+</div>
+<div>
+<span class="inline-block px-2 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed font-label-sm text-label-sm mb-0.5">한국 · 아이코닉스 &amp; 크리에이터</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">K-캐릭터 스튜디오</h3>
+</div>
+</div>
+<button aria-label="K-캐릭터 찜하기" class="brand-heart-btn w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="p-space-md rounded bg-primary-fixed/30 text-on-primary-fixed flex flex-col gap-1">
+<p class="font-label-md text-label-md text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">sentiment_very_satisfied</span> 역주행 밈과 따뜻한 청춘 부적 파워
+      </p>
+<p class="font-body-md text-body-md">
+        아동용 애니 뽀로로에서 썩소와 직장인 공감 밈으로 1030세대의 폭발적 사랑을 얻은 '잔망루피', 그리고 거침없는 응원과 솔직한 위로를 전하는 '최고심'까지 K-컬처 팬덤의 새 주역입니다.
+      </p>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#잔망루피(아이코닉스)</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#최고심</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#무직타이거</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">#다이노탱</span>
+</div>
+<!-- Goods Gallery -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">local_mall</span> 대표 굿즈 갤러리
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">소장품 3종</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Zanmang Loopy pink beaver plush with signature smug smiling face, wearing a tiny corporate ID badge, placed next to a modern laptop on a cozy office desk." src="assets/stitch/brand_10.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">야근 루피 인형 키링</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Gosim energetic handwritten colorful self-esteem lucky charm talisman photo cards with holographic foil borders scattered cheerfully on a warm wooden diary table." src="assets/stitch/brand_11.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">최고심 자존감 부적 팩</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="w-full aspect-square rounded bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Dinotaeng smiling Quokka shaped soft silicone AirPods protective case resting on an ivory knitted cozy table runner." src="assets/stitch/brand_12.jpg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface truncate">쿼카 실리콘 버즈 케이스</span>
+</div>
+</div>
+</div>
+<a class="mt-space-xs h-11 px-4 rounded-full bg-surface-container text-primary font-label-md text-label-md flex items-center justify-between hover:bg-primary-fixed/40 transition-colors" target="_blank" rel="noopener noreferrer" href="https://m.smartstore.naver.com/zanmangloopy">
+<span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">verified</span>잔망루피 &amp; K-크리에이터 스토어</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</article>
+<!-- Interactive Community Tip Box -->
+<section class="flex items-center gap-3 p-space-md rounded-lg bg-surface-container-high text-on-surface shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">lightbulb</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface">알고 계셨나요?</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        내가 가진 굿즈의 브랜드 스토리를 확인하고 [보물함]에 인증하면 특별 배지를 드려요!
+      </p>
+</div>
+</section>
+</div>
+<script>
+  // Filter pill interaction
+  const filterBtns = document.querySelectorAll('.brand-filter-btn');
+  const brandCards = document.querySelectorAll('.brand-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        b.classList.add('bg-surface-container-high', 'text-on-surface');
+      });
+      btn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+      btn.classList.remove('bg-surface-container-high', 'text-on-surface');
+
+      const filter = btn.getAttribute('data-filter');
+      brandCards.forEach(card => {
+        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // Heart toggle interaction with bouncing animation
+  document.querySelectorAll('.brand-heart-btn').forEach(heartBtn => {
+    heartBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const icon = heartBtn.querySelector('.material-symbols-outlined');
+      const isFilled = /FILL\W+1/.test(icon.style.fontVariationSettings);
+      if (isFilled) {
+        icon.style.fontVariationSettings = "'FILL' 0";
+        heartBtn.classList.remove('text-primary');
+        heartBtn.classList.add('text-on-surface-variant');
+      } else {
+        icon.style.fontVariationSettings = "'FILL' 1";
+        heartBtn.classList.add('text-primary');
+        heartBtn.classList.remove('text-on-surface-variant');
+      }
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgb(var(--c-shadow)/0.2)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="character-encyclopedia" href="tab3_dex.html"><span class="material-symbols-outlined text-[22px]">menu_book</span><span class="font-label-sm text-label-sm">도감</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="news-and-trends" href="tab4_trend.html"><span class="material-symbols-outlined text-[22px]">newspaper</span><span class="font-label-sm text-label-sm">트렌드</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] active:scale-95 transition-transform duration-150 text-primary font-bold" data-path="brand-discovery" href="tab1_brands.html"><span class="material-symbols-outlined text-[22px]">domain</span><span class="font-label-sm text-label-sm">브랜드</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="my-treasure-box" href="tab2_treasure.html"><span class="material-symbols-outlined text-[22px]">backpack</span><span class="font-label-sm text-label-sm">보물함</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="user-profile" href="#"><span class="material-symbols-outlined text-[22px]">sentiment_satisfied</span><span class="font-label-sm text-label-sm">프로필</span></a></div></nav><script src="common.js"></script></body></html>

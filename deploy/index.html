@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head><meta charset="utf-8"/><meta name="robots" content="noindex, nofollow"/><meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/><title>캐릭터 랜드 · 도감</title><link rel="icon" type="image/png" href="assets/icons/favicon-48.png"/><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"/><meta name="apple-mobile-web-app-title" content="캐릭터 랜드"/><meta content="mobile_tab" name="shell-type"/><link href="assets/vendor/fonts.css" rel="stylesheet"/>
+<script src="assets/vendor/tailwind.js"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-dim": "#dbdad6", "tertiary-fixed-dim": "#e3c459", "on-error-container": "#93000a", "background": "#fbf9f5", "surface-tint": "#a83255", "on-tertiary-fixed": "#231b00", "inverse-surface": "#30312e", "inverse-primary": "#ffb1c0", "on-surface-variant": "#564145", "surface-container-highest": "#e4e2de", "primary-container": "#ff7597", "error-container": "#ffdad6", "surface-container-low": "#f5f3ef", "on-tertiary-container": "#453700", "on-secondary-fixed-variant": "#004c6c", "surface-container-lowest": "#ffffff", "surface-bright": "#fbf9f5", "secondary-fixed-dim": "#84cfff", "surface-variant": "#e4e2de", "secondary-container": "#76cafe", "surface-container": "#efeeea", "outline": "#8a7175", "tertiary": "#715c00", "surface-container-high": "#eae8e4", "on-secondary": "#ffffff", "on-secondary-fixed": "#001e2e", "surface": "#fbf9f5", "secondary-fixed": "#c7e7ff", "on-primary": "#ffffff", "on-surface": "#1b1c1a", "on-primary-container": "#740430", "on-tertiary": "#ffffff", "primary-fixed": "#ffd9df", "error": "#ba1a1a", "inverse-on-surface": "#f2f0ed", "primary": "#a83255", "on-error": "#ffffff", "on-background": "#1b1c1a", "primary-fixed-dim": "#ffb1c0", "secondary": "#00658e", "tertiary-fixed": "#ffe179", "on-secondary-container": "#005478", "on-tertiary-fixed-variant": "#554500", "outline-variant": "#ddbfc3", "tertiary-container": "#bca038", "on-primary-fixed-variant": "#88183e", "on-primary-fixed": "#3f0016" }, borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, spacing: { "space-xl": "1.75rem", "space-2xl": "2.5rem", "space-md": "0.875rem", "space-sm": "0.5rem", "margin": "1.5rem", "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "space-lg": "1.25rem", "gutter": "1rem", "margin-mobile": "1rem" }, fontFamily: { "label-md": ["Nunito Sans"], "body-lg": ["Nunito Sans"], "display-lg": ["Plus Jakarta Sans"], "label-sm": ["Nunito Sans"], "label-lg": ["Nunito Sans"], "body-sm": ["Nunito Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Nunito Sans"] }, fontSize: { "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "fontWeight": "800" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "17px", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "800" }], "headline-lg": ["26px", { "lineHeight": "34px", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }] } } } }</script><script src="theme.js"></script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<link href="responsive.css" rel="stylesheet"/></head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen antialiased selection:bg-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed"><span class="material-symbols-outlined text-[18px] text-primary animate-pulse">auto_awesome</span><span class="font-headline-sm text-headline-sm tracking-tight text-primary">캐릭터 랜드</span></div></div><div class="flex items-center gap-space-xs"><a class="h-11 px-3 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md flex items-center gap-1 shadow-[0_4px_16px_rgb(var(--c-primary-container)/0.25)] active:scale-95 transition-transform duration-150" data-path="register-treasure" href="tab2_treasure.html#register"><span class="material-symbols-outlined text-[18px]">add_circle</span><span>보물 등록</span></a><button aria-label="하트 알림" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary active:scale-95 transition-all" type="button"><span class="material-symbols-outlined text-[22px]">favorite</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Floating Banner Card -->
+<section class="px-margin-mobile pt-space-md pb-space-sm">
+<div class="relative overflow-hidden rounded-lg bg-surface-container-lowest p-space-lg shadow-[0_8px_24px_-4px_rgb(var(--c-shadow)/0.3)]">
+<!-- Decorative Pastel Radial Glows -->
+<div class="absolute -top-10 -right-10 w-36 h-36 rounded-full bg-primary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-8 -left-6 w-32 h-32 rounded-full bg-tertiary-fixed/30 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex items-start justify-between gap-space-sm">
+<div class="flex-1">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed mb-space-xs">
+<span class="material-symbols-outlined text-[14px]">family_star</span>
+<span class="font-label-sm text-label-sm">취향으로 만나는 즐거움</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-tight">
+            요즘 제일 핫한<br/>
+<span class="text-primary font-display-lg-mobile text-[22px]">캐릭터 백과사전 📚</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            나의 최애부터 힐링 굿즈까지, 한눈에!
+          </p>
+</div>
+<div class="relative w-16 h-16 shrink-0 rounded-full bg-primary-fixed/60 flex items-center justify-center shadow-inner">
+<img class="w-14 h-14 object-contain drop-shadow-sm rounded-full" src="assets/art/dex_01.svg"/>
+</div>
+</div>
+<!-- Quick Action Counter Chips -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between gap-2 border-t border-surface-container-high/60">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span>도감에 등록된 캐릭터 <strong id="dexTotal">8종</strong></span>
+</div>
+<div class="flex items-center gap-1 text-primary font-label-sm text-label-sm">
+<span>인기 투표 진행중</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Search Input Bar -->
+<section class="px-margin-mobile pt-space-xs pb-space-sm">
+<div class="relative flex items-center w-full">
+<span class="material-symbols-outlined absolute left-4 text-outline text-[22px] pointer-events-none">search</span>
+<input class="w-full h-12 pl-12 pr-10 rounded-full bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-outline shadow-[0_4px_16px_rgb(var(--c-shadow)/0.2)] focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="characterSearchInput" placeholder="캐릭터 이름, 작가, 키워드 (예: 치이카와, 산리오)" type="search"/>
+<button aria-label="검색창 지우기" class="hidden absolute right-3 w-7 h-7 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center active:scale-95" id="clearSearchBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</section>
+<!-- Horizontal Filter Chips Carousel -->
+<section class="w-full overflow-x-auto px-margin-mobile py-space-xs no-scrollbar flex items-center gap-2">
+<button class="filter-chip active shrink-0 px-4 h-9 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-[0_4px_12px_rgb(var(--c-primary)/0.3)] active:scale-95 transition-all flex items-center gap-1.5" data-filter="all" type="button">
+<span class="material-symbols-outlined text-[16px]">apps</span>
+<span>전체보기</span>
+</button>
+<button class="filter-chip shrink-0 px-3.5 h-9 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all flex items-center gap-1.5 hover:bg-surface-container" data-filter="sns" type="button">
+<span>📱</span>
+<span>SNS/웹툰형 (먼작귀·빤쮸)</span>
+</button>
+<button class="filter-chip shrink-0 px-3.5 h-9 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all flex items-center gap-1.5 hover:bg-surface-container" data-filter="sanrio" type="button">
+<span>🎀</span>
+<span>산리오 (Sanrio)</span>
+</button>
+<button class="filter-chip shrink-0 px-3.5 h-9 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all flex items-center gap-1.5 hover:bg-surface-container" data-filter="k-character" type="button">
+<span>🇰🇷</span>
+<span>K-캐릭터 (잔망루피)</span>
+</button>
+<button class="filter-chip shrink-0 px-3.5 h-9 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm active:scale-95 transition-all flex items-center gap-1.5 hover:bg-surface-container" data-filter="classic" type="button">
+<span>⭐</span>
+<span>명예의 전당</span>
+</button>
+</section>
+<!-- Section Stats & Sorting Header -->
+<section class="px-margin-mobile pt-space-md pb-space-xs flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">도감 리스트</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm" id="characterCountBadge">8개 캐릭터</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">swap_vert</span>
+<select class="bg-transparent text-on-surface-variant font-label-sm text-label-sm focus:outline-none cursor-pointer" id="sortSelect">
+<option value="popularity">인기순</option>
+<option value="name">이름 가나다순</option>
+<option value="likes">찜 많은 순</option>
+</select>
+</div>
+</section>
+<!-- 2-Column Responsive Card Grid -->
+<section class="px-margin-mobile pt-space-xs pb-space-xl">
+<div class="grid grid-cols-2 gap-gutter-mobile" id="characterCardGrid">
+<!-- Card 1: 치이카와 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="sns" data-name="치이카와 Chiikawa 먼작귀">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span>🍓</span> 인기 절정
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<!-- Avatar Halo -->
+<div class="relative w-full aspect-square rounded bg-primary-fixed/40 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-fixed/60 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_02.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">스파이럴 큐트</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">치이카와</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Chiikawa · 먼작귀</span>
+<!-- Signature Catchphrase Bubble -->
+<div class="mt-2 p-2 rounded bg-primary-fixed/30 text-on-primary-fixed-variant font-label-sm text-label-sm italic text-center leading-snug">
+            “와아... (눈물 글썽)”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            겁이 많고 자주 울지만, 친구를 위해서라면 용기를 내는 노력파!
+          </p>
+<!-- Costume Milestone Tags -->
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#기본모습</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#초밥에디션</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#잠옷파티</span>
+</div>
+</div>
+</article>
+<!-- Card 2: 하치와레 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="sns" data-name="하치와레 Hachiware 고양이">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+<span>💙</span> 공감 요정
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<!-- Avatar Halo -->
+<div class="relative w-full aspect-square rounded bg-secondary-fixed/50 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-secondary-fixed/70 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_03.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">스파이럴 큐트</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">하치와레</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Hachiware · 푸른 가르마</span>
+<!-- Signature Catchphrase Bubble -->
+<div class="mt-2 p-2 rounded bg-secondary-fixed/40 text-on-secondary-fixed-variant font-label-sm text-label-sm italic text-center leading-snug">
+            “어떻게든 될 거야! 🎸”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            말을 유창하게 하는 긍정 대장! 친구를 감싸주는 다정한 낭만파.
+          </p>
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#기본모습</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#기타연주자</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#할로윈마법사</span>
+</div>
+</div>
+</article>
+<!-- Card 3: 우사기 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="sns" data-name="우사기 Usagi 토끼">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span>⚡</span> 능력 만렙
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<div class="relative w-full aspect-square rounded bg-tertiary-fixed/40 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary-fixed/60 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_04_crop.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">스파이럴 큐트</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">우사기</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Usagi · 미친 텐션 토끼</span>
+<div class="mt-2 p-2 rounded bg-tertiary-fixed/30 text-on-tertiary-fixed font-label-sm text-label-sm italic text-center leading-snug">
+            “우라! 야하-! 푸르르!”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            기행을 일삼지만 사실 제초 2급 자격증을 가진 최강 실력자!
+          </p>
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#기본모습</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#악마날개</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#군함초밥</span>
+</div>
+</div>
+</article>
+<!-- Card 4: 쿠리만쥬 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="sns" data-name="쿠리만쥬 Kurimanju 밤만주">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm">
+<span>🍺</span> 직장인 원픽
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<div class="relative w-full aspect-square rounded bg-tertiary-container/20 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary-container/30 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_05.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">스파이럴 큐트</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">쿠리만쥬</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Kurimanju · 낭만 선배</span>
+<div class="mt-2 p-2 rounded bg-tertiary-fixed/30 text-on-tertiary-fixed font-label-sm text-label-sm italic text-center leading-snug">
+            “캬아아아-! (시원한 한숨)”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            맛있는 안주와 시원한 음료를 마시고 카- 감탄하는 인생 선배!
+          </p>
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#피크닉마스코트</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#퇴근길맥주룩</span>
+</div>
+</div>
+</article>
+<!-- Card 5: 시나모롤 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="sanrio classic" data-name="시나모롤 Cinnamoroll 산리오 강아지">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+<span>👑</span> 명예의 전당
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<div class="relative w-full aspect-square rounded bg-secondary-fixed/30 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-secondary-fixed/50 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_06_crop.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">산리오 (Sanrio)</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">시나모롤</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Cinnamoroll · 하늘 강아지</span>
+<div class="mt-2 p-2 rounded bg-secondary-fixed/30 text-on-secondary-fixed-variant font-label-sm text-label-sm italic text-center leading-snug">
+            “달콤한 시나몬 롤 냄새!”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            하늘 구름 위에서 태어난 강아지. 큰 귀를 파닥이며 날아다녀요.
+          </p>
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#파스텔리본</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#카페에이프런</span>
+</div>
+</div>
+</article>
+<!-- Card 6: 쿠로미 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="sanrio" data-name="쿠로미 Kuromi 산리오 악동">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span>🖤</span> MZ 최애
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<div class="relative w-full aspect-square rounded bg-primary-fixed/30 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-fixed/50 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_07.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">산리오 (Sanrio)</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">쿠로미</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Kuromi · 당당한 아이콘</span>
+<div class="mt-2 p-2 rounded bg-primary-fixed/40 text-on-primary-fixed font-label-sm text-label-sm italic text-center leading-snug">
+            “난 나답게 살 거야! 🖤”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            검은 두건에 핑크 해골이 포인트! 거칠어 보이지만 순정파 소녀.
+          </p>
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#블랙고스룩</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#퍼플레이스</span>
+</div>
+</div>
+</article>
+<!-- Card 7: 잔망루피 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="k-character" data-name="잔망루피 Zanmang Loopy 루피 비버">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">
+<span>👑</span> 밈(Meme) 제왕
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<div class="relative w-full aspect-square rounded bg-primary-fixed-dim/40 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-primary-fixed-dim/60 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_08.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">아이코닉스</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">잔망루피</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Zanmang Loopy · K-캐릭터</span>
+<div class="mt-2 p-2 rounded bg-primary-fixed/30 text-on-primary-fixed font-label-sm text-label-sm italic text-center leading-snug">
+            “군침이 싹 도노~ (썩소)”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            착한 꼬마 비버에서 네티즌 합성으로 역주행한 대세 스핀오프!
+          </p>
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#야근직장인룩</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#군침루피</span>
+</div>
+</div>
+</article>
+<!-- Card 8: 빤쮸토끼 -->
+<article class="character-card group relative flex flex-col rounded-lg bg-surface-container-lowest p-3 shadow-[0_6px_20px_-2px_rgb(var(--c-shadow)/0.3)] transition-all duration-200 hover:-translate-y-1" data-category="sns" data-name="빤쮸토끼 Opanchu Usagi 토끼">
+<div class="flex items-center justify-between gap-1 mb-2">
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm">
+<span>😭</span> 짠내 폭발
+          </span>
+<button aria-label="찜하기" class="heart-toggle w-8 h-8 rounded-full flex items-center justify-center text-outline-variant hover:text-primary active:scale-125 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">favorite</span>
+</button>
+</div>
+<div class="relative w-full aspect-square rounded bg-secondary-fixed/40 flex items-center justify-center overflow-hidden mb-2 shadow-inner">
+<div class="absolute inset-0 bg-gradient-to-t from-secondary-fixed/60 to-transparent"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-200" src="assets/art/dex_09.svg"/>
+<span class="absolute z-10 bottom-1 right-1.5 px-1.5 py-0.2 rounded-full bg-surface-container-lowest/90 font-label-sm text-[10px] text-on-surface-variant shadow-xs">카와이소니</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface tracking-tight truncate">빤쮸토끼</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Opanchu Usagi · 억울미</span>
+<div class="mt-2 p-2 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm italic text-center leading-snug">
+            “언제나 울먹이는 눈망울...”
+          </div>
+<p class="mt-2 font-body-sm text-[12px] leading-tight text-on-surface-variant line-clamp-2">
+            남을 위해 최선을 다하지만 항상 손해보고 억울한 일만 겪는 토끼!
+          </p>
+<div class="mt-auto pt-2.5 flex flex-wrap gap-1">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#하얀빤쮸</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-[10px] text-on-surface-variant">#비맞은생쥐룩</span>
+</div>
+</div>
+</article>
+</div>
+<!-- Empty Search State -->
+<div class="hidden flex-col items-center justify-center py-16 text-center" id="noResultsState">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center text-primary mb-3">
+<span class="material-symbols-outlined text-[32px]">sentiment_dissatisfied</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface">찾으시는 캐릭터가 없어요</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">다른 키워드나 태그로 다시 검색해보세요!</p>
+<button class="mt-4 px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md active:scale-95 shadow-sm" id="resetSearchFilterBtn" type="button">
+        전체 리스트 보기
+      </button>
+</div>
+</section>
+<!-- Curated Collection Spotlight Bento Block -->
+<section class="px-margin-mobile pb-space-2xl">
+<div class="rounded-lg bg-surface-container p-space-lg relative overflow-hidden">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-[20px]">recommend</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">이달의 테마 기획전</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+        전 세계를 사로잡은 ‘스파이럴 큐트’ 캐릭터의 인기 비결
+      </p>
+<div class="grid grid-cols-2 gap-2">
+<div class="p-3 rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm">전문가 칼럼</span>
+</div>
+<span class="font-headline-sm text-[14px] text-on-surface mt-2">먼작귀 신드롬과 어른들의 위로</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-1">트렌드 탭에서 보기</span>
+</div>
+<div class="p-3 rounded bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">analytics</span>
+<span class="font-label-sm text-label-sm">굿즈 리포트</span>
+</div>
+<span class="font-headline-sm text-[14px] text-on-surface mt-2">팝업스토어 오픈런 실시간 대기</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-1">누이카츠·오픈런 정리</span>
+</div>
+</div>
+</div>
+<!-- Editorial Footer Notice -->
+<div class="mt-space-lg text-center font-body-sm text-[11px] text-outline leading-relaxed px-4">
+      💡 캐릭터 랜드는 남녀노소 누구나 즐기는 건전한 Fandom 공간입니다.<br/>
+      Character Land © 2026. Designed with joy for every collector.
+    </div>
+</section>
+</div>
+<script>
+  (function initCharacterLand() {
+    const searchInput = document.getElementById('characterSearchInput');
+    const clearBtn = document.getElementById('clearSearchBtn');
+    const filterChips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.character-card');
+    const countBadge = document.getElementById('characterCountBadge');
+    const noResults = document.getElementById('noResultsState');
+    const resetBtn = document.getElementById('resetSearchFilterBtn');
+    const heartButtons = document.querySelectorAll('.heart-toggle');
+
+    let currentFilter = 'all';
+
+    function applyFilters() {
+      const query = (searchInput.value || '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const category = card.getAttribute('data-category');
+        const title = card.querySelector('h3').textContent.trim();
+        const info = typeof CHARACTER_DATA === 'undefined' ? null : CHARACTER_DATA.find(c => c.name.startsWith(title));
+        const nameKeywords = [card.getAttribute('data-name'), card.textContent, info && info.koreanTitle, info && info.creator, info && info.company]
+          .join(' ').toLowerCase();
+
+        const matchesCategory = (currentFilter === 'all') || category.split(' ').includes(currentFilter);
+        const matchesQuery = !query || nameKeywords.includes(query);
+
+        if (matchesCategory && matchesQuery) {
+          card.classList.remove('hidden');
+          card.classList.add('flex');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+          card.classList.remove('flex');
+        }
+      });
+
+      countBadge.textContent = visibleCount + '개 캐릭터';
+
+      if (visibleCount === 0) {
+        noResults.classList.remove('hidden');
+        noResults.classList.add('flex');
+      } else {
+        noResults.classList.add('hidden');
+        noResults.classList.remove('flex');
+      }
+
+      if (query.length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+    }
+
+    // Filter Chips Click
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => {
+          c.classList.remove('bg-primary', 'text-on-primary', 'shadow-[0_4px_12px_rgb(var(--c-primary)/0.3)]', 'active');
+          c.classList.add('bg-surface-container-lowest', 'text-on-surface');
+        });
+        chip.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+        chip.classList.add('bg-primary', 'text-on-primary', 'shadow-[0_4px_12px_rgb(var(--c-primary)/0.3)]', 'active');
+
+        currentFilter = chip.getAttribute('data-filter');
+        applyFilters();
+      });
+    });
+
+    // Search events
+    searchInput.addEventListener('input', applyFilters);
+    clearBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      applyFilters();
+      searchInput.focus();
+    });
+
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      currentFilter = 'all';
+      filterChips.forEach(c => {
+        if (c.getAttribute('data-filter') === 'all') {
+          c.classList.add('bg-primary', 'text-on-primary', 'shadow-[0_4px_12px_rgb(var(--c-primary)/0.3)]', 'active');
+          c.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+        } else {
+          c.classList.remove('bg-primary', 'text-on-primary', 'shadow-[0_4px_12px_rgb(var(--c-primary)/0.3)]', 'active');
+          c.classList.add('bg-surface-container-lowest', 'text-on-surface');
+        }
+      });
+      applyFilters();
+    });
+
+    // Heart Toggle Micro-Interaction
+    heartButtons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isFilled = icon.style.fontVariationSettings && /FILL\W+1/.test(icon.style.fontVariationSettings);
+
+        if (isFilled) {
+          icon.style.fontVariationSettings = "'FILL' 0";
+          btn.classList.remove('text-primary');
+          btn.classList.add('text-outline-variant');
+        } else {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          btn.classList.add('text-primary');
+          btn.classList.remove('text-outline-variant');
+
+          // Spring pop feedback
+          btn.style.transform = 'scale(1.35)';
+          setTimeout(() => {
+            btn.style.transform = 'scale(1)';
+          }, 180);
+        }
+      });
+    });
+  })();
+</script><p class="px-margin-mobile py-space-md text-center font-body-sm text-body-sm text-on-surface-variant">개인이 만든 비공식 팬 페이지예요. 캐릭터와 브랜드의 이름 · 상표 권리는 각 권리자에게 있으며, 해당 회사들과 관계가 없습니다. 그림은 소재를 나타낸 아이콘입니다. <a class="underline" href="licenses.txt">사용한 오픈소스</a></p></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgb(var(--c-shadow)/0.2)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] active:scale-95 transition-transform duration-150 text-primary font-bold" data-path="character-encyclopedia" href="tab3_dex.html"><span class="material-symbols-outlined text-[22px]">menu_book</span><span class="font-label-sm text-label-sm">도감</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="news-and-trends" href="tab4_trend.html"><span class="material-symbols-outlined text-[22px]">newspaper</span><span class="font-label-sm text-label-sm">트렌드</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="brand-discovery" href="tab1_brands.html"><span class="material-symbols-outlined text-[22px]">domain</span><span class="font-label-sm text-label-sm">브랜드</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="my-treasure-box" href="tab2_treasure.html"><span class="material-symbols-outlined text-[22px]">backpack</span><span class="font-label-sm text-label-sm">보물함</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-primary active:scale-95 transition-transform duration-150" data-path="user-profile" href="#"><span class="material-symbols-outlined text-[22px]">sentiment_satisfied</span><span class="font-label-sm text-label-sm">프로필</span></a></div></nav><script src="data.js"></script><script src="common.js"></script></body></html>

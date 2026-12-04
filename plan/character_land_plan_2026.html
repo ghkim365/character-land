@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>character_land 프로젝트 계획서 &amp; 작업 일지 (2026)</title>
+<style>
+  body { margin: 0; background: #f8fafc; color: #1e293b; font: 14.5px/1.65 -apple-system, 'Pretendard', 'Malgun Gothic', sans-serif; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 28px 18px 60px; }
+  header { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 22px 26px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+  header h1 { margin: 0 0 6px; font-size: 22px; }
+  .meta { color: #64748b; font-size: 13.5px; }
+  .tabs { display: flex; gap: 6px; border-bottom: 2px solid #e2e8f0; margin-bottom: 20px; }
+  .tabs button { font: inherit; font-weight: 700; color: #64748b; background: #f1f5f9; border: 1px solid #cbd5e1; border-bottom: none; border-radius: 8px 8px 0 0; padding: 10px 20px; cursor: pointer; }
+  .tabs button.on { background: #ffffff; color: #0058be; border-top: 3px solid #0058be; margin-bottom: -2px; padding-bottom: 12px; }
+  .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 22px; margin-bottom: 16px; }
+  .card h2 { margin: 0 0 10px; font-size: 17px; color: #0f172a; }
+  .log-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #f1f5f9; }
+  .log-date { font-size: 16px; font-weight: 800; color: #0058be; }
+  .chat-btn { display: inline-block; background: #eff6ff; color: #0058be; border: 1px solid #bfdbfe; border-radius: 6px; padding: 6px 12px; font-size: 13px; font-weight: 700; text-decoration: none; }
+  .chat-btn:hover { background: #dbeafe; }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  code { background: #0f172a; color: #f8fafc; padding: 1px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 13px; }
+  .todo { background: #fefce8; border-left: 5px solid #d97706; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🧸 character_land 프로젝트 계획서 (2026)</h1>
+    <div class="meta">프로젝트 경로: <code>E:\Antigravity\character_land</code> · 백업 경로: <code>H:\Antigravity\backup_com\character_land_latest</code></div>
+  </header>
+
+  <div class="tabs">
+    <button data-t="overview">📋 프로젝트 개요</button>
+    <button data-t="log" class="on">📝 작업 일지</button>
+  </div>
+
+  <section id="overview" hidden>
+    <div class="card">
+      <h2>프로젝트 목적</h2>
+      <p>아이와 성인이 함께 즐길 수 있는 최신 캐릭터 도감, 탄생 비하인드, 브랜드 명가(산리오·스파이럴 큐트 등), 트렌드 리포트 및 우리 집 컬렉션(보물함) 관리 웹 앱.</p>
+    </div>
+    <div class="card todo">
+      <h2>남은 작업</h2>
+      <ul>
+        <li>반응 없는 버튼과 빈 링크 연결 (프로필, 정렬, "추억 더보기" 등)</li>
+        <li>인터넷 없이 열리도록 Tailwind와 Google Fonts·아이콘 내려받기</li>
+        <li>작업 문서 <code>20261205_0711AM_HOME</code> 항목에 이번 작업 기록</li>
+        <li><code>plan/</code> 대화 기록 및 계획서 파일을 H 드라이브 백업에 반영</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="log">
+    <div class="card">
+      <div class="log-head">
+        <span class="log-date">📅 2026-12-05 (토)</span>
+        <a class="chat-btn" href="character_land_chat_history_20261205.html" target="_blank">💬 통합 AI 대화 내역</a>
+      </div>
+      <ul>
+        <li><strong>보물 등록·저장 기능 복구 (Claude):</strong> <code>treasure.js</code> 신규 작성 및 HTML 5개 연동(사진 선택, localStorage 저장·삭제).</li>
+        <li><strong>외부 이미지 로컬화 (Claude):</strong> 외부 이미지 25개를 <code>assets/stitch/</code>로 내려받고 경로 변경, 오프라인 로딩 검증 완료.</li>
+        <li><strong>H 드라이브 백업 동기화 (Claude):</strong> <code>H:\Antigravity\backup_com\character_land_latest</code> 82개 파일 해시 일치 확인.</li>
+        <li><strong>통합 대화록 및 계획서 정비 (Antigravity):</strong> <code>plan/character_land_chat_history_20261205.html</code>·<code>.md</code>의 Antigravity 탭 갱신 및 <code>plan/character_land_plan_2026.html</code> 작업 일지 생성·연동.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="log-head">
+        <span class="log-date">📅 2026-11-06 (금)</span>
+        <a class="chat-btn" href="character_land_chat_history_20261205.html" target="_blank">💬 통합 AI 대화 내역</a>
+      </div>
+      <ul>
+        <li><strong>기획 및 프로토타입 구축 (Antigravity):</strong> KBS 뉴스광장 치이카와 열풍 캡처 20장 분석 후 파스텔·글래스모피즘 UI 기반 <code>Character Land</code> 웹 앱(<code>index.html</code>, <code>style.css</code>, <code>data.js</code>, <code>app.js</code>) 제작 및 로컬 서버(8080) 검증.</li>
+        <li><strong>COM 백업 보관 확인 (Antigravity):</strong> <code>H:\Antigravity\backup_com\character_land_latest</code> 원본 보관 상태 확인.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+<script>
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('section').forEach(s => s.hidden = s.id !== b.dataset.t);
+});
+</script>
+</body>
+</html>
+
