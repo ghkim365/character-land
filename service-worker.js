@@ -1,4 +1,4 @@
-const CACHE_NAME = 'character-land-cache-v1';
+const CACHE_NAME = 'character-land-cache-v2';
 const ASSETS = [
   './',
   './index.html',
@@ -15,7 +15,7 @@ const ASSETS = [
   './pwa.js',
   './responsive.css',
   './assets/icons/favicon-48.png',
-  './assets/icons/apple-touch-icon.png'
+  './assets/icons/app-icon-bunny.png'
 ];
 
 self.addEventListener('install', (event) => {
