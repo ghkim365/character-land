@@ -11,7 +11,7 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 const out = path.join(root, "deploy");
 const MARK = "build_info.txt";
 const PAGES = ["index.html", "tab1_brands.html", "tab2_treasure.html", "tab3_dex.html", "tab4_trend.html"];
-const FILES = ["common.js", "data.js", "treasure.js", "share.js", "theme.js", "responsive.css"];
+const FILES = ["common.js", "data.js", "treasure.js", "share.js", "theme.js", "pwa.js", "manifest.json", "service-worker.js", "responsive.css"];
 const FOLDERS = ["assets/vendor", "assets/icons"];
 
 // 이름: [배경 위쪽 색, 배경 아래쪽 색, 소재 그림]  — 캐릭터의 얼굴이나 몸은 그리지 않는다

@@ -1,0 +1,30 @@
+{
+  "name": "캐릭터 랜드 - 캐릭터 도감 & 보물함",
+  "short_name": "캐릭터 랜드",
+  "description": "우리 아이와 함께 보는 요즘 유행 캐릭터 도감, 트렌드 스토리 & 보물함 PWA",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf9f5",
+  "theme_color": "#a83255",
+  "categories": [
+    "entertainment",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/apple-touch-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
